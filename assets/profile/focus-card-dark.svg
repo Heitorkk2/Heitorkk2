@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="104" viewBox="0 0 840 104" role="img" aria-label="AI &amp; PyTorch: Isla-SNN, Rinne-1 &amp; Kitsune · Robotics &amp; 3D: Yunna Humanoid, FreeCAD &amp; Three.js · Rockets &amp; Sky: KNSU Rockets, Flight Computers &amp; Meteorology">
+  <defs>
+    <linearGradient id="cardStrokeD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E5B96B" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#87C7F5" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F2A7C6" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="cardFillD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141821"/>
+      <stop offset="50%" stop-color="#17161D"/>
+      <stop offset="100%" stop-color="#19161B"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="836" height="96" rx="14" fill="url(#cardFillD)" stroke="url(#cardStrokeD)" stroke-width="1.2"/>
+
+  <text x="32" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.8" fill="#E5B96B">01 · AI &amp; PYTORCH</text>
+  <text x="32" y="59" font-family="Georgia, 'Palatino Linotype', serif" font-size="18" fill="#F8F6F2">Neural Architectures</text>
+  <text x="32" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#9A9188">Isla-SNN, Rinne 1-bit &amp; Kitsune TTS</text>
+
+  <line x1="286" y1="24" x2="286" y2="80" stroke="#2D2A32" stroke-width="1"/>
+
+  <text x="310" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.8" fill="#87C7F5">02 · ROBOTICS &amp; 3D</text>
+  <text x="310" y="59" font-family="Georgia, 'Palatino Linotype', serif" font-size="18" fill="#F8F6F2">Humanoids &amp; WebGL</text>
+  <text x="310" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#9A9188">Yunna &amp; Kirara, FreeCAD &amp; Three.js</text>
+
+  <line x1="564" y1="24" x2="564" y2="80" stroke="#2D2A32" stroke-width="1"/>
+
+  <text x="588" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.8" fill="#F2A7C6">03 · ROCKETS &amp; SKY</text>
+  <text x="588" y="59" font-family="Georgia, 'Palatino Linotype', serif" font-size="18" fill="#F8F6F2">Avionics &amp; Weather</text>
+  <text x="588" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#9A9188">KNSU rockets, flight computers &amp; IoT</text>
+</svg>

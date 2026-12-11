@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="42" viewBox="0 0 380 42" role="img" aria-label="Visit @NakamuraIA on GitHub">
+  <defs>
+    <linearGradient id="wifeStrokeD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E5B96B" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#FAE6AE" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#CA9345" stop-opacity="0.4"/>
+    </linearGradient>
+    <linearGradient id="wifeTextD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAE6AE"/>
+      <stop offset="55%" stop-color="#E5B96B"/>
+      <stop offset="100%" stop-color="#CA9345"/>
+    </linearGradient>
+    <linearGradient id="wifeFillD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16161B"/>
+      <stop offset="50%" stop-color="#1C1917"/>
+      <stop offset="100%" stop-color="#16161B"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: reduce) { .hb { animation: none; } }
+    .hb { animation: beat 3.6s ease-in-out infinite; }
+    @keyframes beat { 0%,100% { opacity: 0.65; } 50% { opacity: 1; } }
+  </style>
+  <rect x="2" y="3" width="376" height="36" rx="18" fill="url(#wifeFillD)" stroke="url(#wifeStrokeD)" stroke-width="1.15"/>
+  <g transform="translate(18 11) scale(0.62)">
+    <g fill="#E5B96B">
+      <ellipse cx="16" cy="9" rx="4.9" ry="7"/>
+      <ellipse cx="16" cy="9" rx="4.9" ry="7" transform="rotate(72 16 16)"/>
+      <ellipse cx="16" cy="9" rx="4.9" ry="7" transform="rotate(144 16 16)"/>
+      <ellipse cx="16" cy="9" rx="4.9" ry="7" transform="rotate(216 16 16)"/>
+      <ellipse cx="16" cy="9" rx="4.9" ry="7" transform="rotate(288 16 16)"/>
+    </g>
+    <circle cx="16" cy="16" r="3.4" fill="#1C1917"/>
+  </g>
+  <text x="190" y="26" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="14.5" letter-spacing="0.2">
+    <tspan fill="#E4DDD5">my other half · </tspan><tspan fill="url(#wifeTextD)" font-style="italic">@NakamuraIA</tspan><tspan fill="#FAE6AE" class="hb">  ♡</tspan>
+  </text>
+  <path d="M350 24 L357 17 M352 17 H357 V22" fill="none" stroke="#E5B96B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

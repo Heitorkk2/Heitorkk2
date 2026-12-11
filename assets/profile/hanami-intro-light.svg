@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="128" viewBox="0 0 840 128" role="img" aria-label="Welcome to my little universe — hi, i'm Heitorkk2_">
+  <defs>
+    <linearGradient id="wheatLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D49E48"/>
+      <stop offset="55%" stop-color="#BA8232"/>
+      <stop offset="100%" stop-color="#9A6522"/>
+    </linearGradient>
+    <linearGradient id="wheatLineLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C99244" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C99244" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#E08EB0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: reduce) { .tw { animation: none; } }
+    .tw { animation: pulse 4.4s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: 0.4; } 50% { opacity: 1; } }
+  </style>
+  <text x="420" y="26" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="3.4" fill="#8C7B6B">WELCOME TO MY LITTLE UNIVERSE</text>
+  <text x="420" y="88" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', serif" font-size="52" letter-spacing="-0.5">
+    <tspan fill="#2B231D">hi, i'm </tspan><tspan fill="url(#wheatLight)" font-style="italic">Heitorkk2_</tspan>
+  </text>
+  <path d="M240 108 Q420 118 600 108" fill="none" stroke="url(#wheatLineLight)" stroke-width="1.6" stroke-linecap="round"/>
+  <path class="tw" d="M642 54 Q644 63 653 65 Q644 67 642 76 Q640 67 631 65 Q640 63 642 54 Z" fill="#C99244"/>
+</svg>
